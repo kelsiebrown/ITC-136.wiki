@@ -1,0 +1,1 @@
+This project is licensed under the [https://www.gnu.org/licenses/gpl-3.0.en.html](GNU General Public License v3.0). This license allows other developers to copy, distribute, or otherwise modify any code, as long as stated changes are recorded in source files. Warranties and fees are allowed under this license. All work must follow the general rules of the GPL.
